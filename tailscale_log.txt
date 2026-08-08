@@ -1,0 +1,110 @@
+2026/08/08 21:26:32 logtail started
+2026/08/08 21:26:32 Program starting: v1.80.2-t62b8bf6a0-g3c35ee987, Go 1.23.5: []string{"./tailscaled"}
+2026/08/08 21:26:32 LogID: d941d466a12ea8d32cf3032af11faf5877fe33d4c5961f3b3f7d588a1406ad7a
+2026/08/08 21:26:32 logpolicy: using system state directory "/var/lib/tailscale"
+2026/08/08 21:26:32 dns: resolvedIsActuallyResolver error: resolv.conf doesn't point to systemd-resolved; points to [127.0.0.53 168.63.129.16]
+2026/08/08 21:26:32 dns: [rc=resolved resolved=not-in-use ret=direct]
+2026/08/08 21:26:32 dns: using "direct" mode
+2026/08/08 21:26:32 dns: using *dns.directManager
+2026/08/08 21:26:32 dns: inotify addwatch: context canceled
+2026/08/08 21:26:32 wgengine.NewUserspaceEngine(tun "tailscale0") ...
+2026/08/08 21:26:32 dns: resolvedIsActuallyResolver error: resolv.conf doesn't point to systemd-resolved; points to [127.0.0.53 168.63.129.16]
+2026/08/08 21:26:32 dns: [rc=resolved resolved=not-in-use ret=direct]
+2026/08/08 21:26:32 dns: using "direct" mode
+2026/08/08 21:26:32 dns: using *dns.directManager
+2026/08/08 21:26:32 link state: interfaces.State{defaultRoute=eth0 ifs={docker0:[172.17.0.1/16] eth0:[10.0.1.107/16 llu6]} v4=true v6=false}
+2026/08/08 21:26:32 onPortUpdate(port=55245, network=udp6)
+2026/08/08 21:26:32 router: using firewall mode pref 
+2026/08/08 21:26:32 router: default choosing iptables
+2026/08/08 21:26:32 router: netfilter running in iptables mode v6 = true, v6filter = true, v6nat = true
+2026/08/08 21:26:32 onPortUpdate(port=52077, network=udp4)
+2026/08/08 21:26:32 magicsock: disco key = d:cfdab34dd988a07f
+2026/08/08 21:26:32 Creating WireGuard device...
+2026/08/08 21:26:32 Bringing WireGuard device up...
+2026/08/08 21:26:32 Bringing router up...
+2026/08/08 21:26:32 Clearing router settings...
+2026/08/08 21:26:32 Starting network monitor...
+2026/08/08 21:26:32 Engine created.
+2026/08/08 21:26:32 external route: up
+2026/08/08 21:26:32 monitor: [unexpected] network state changed, but stringification didn't: interfaces.State{defaultRoute=eth0 ifs={docker0:[172.17.0.1/16] eth0:[10.0.1.107/16 llu6]} v4=true v6=false}
+2026/08/08 21:26:32 monitor: [unexpected] old: {"InterfaceIPs":{"docker0":["172.17.0.1/16"],"eth0":["10.0.1.107/16","fe80::7e1e:52ff:fea3:dc89/64"],"lo":["127.0.0.1/8","::1/128"]},"Interface":{"docker0":{"Index":3,"MTU":1500,"Name":"docker0","HardwareAddr":"AkLEW1pr","Flags":19,"AltAddrs":null,"Desc":""},"eth0":{"Index":2,"MTU":1500,"Name":"eth0","HardwareAddr":"fB5So9yJ","Flags":51,"AltAddrs":null,"Desc":""},"lo":{"Index":1,"MTU":65536,"Name":"lo","HardwareAddr":null,"Flags":37,"AltAddrs":null,"Desc":""}},"HaveV6":false,"HaveV4":true,"IsExpensive":false,"DefaultRouteInterface":"eth0","HTTPProxy":"","PAC":""}
+2026/08/08 21:26:32 monitor: [unexpected] new: {"InterfaceIPs":{"docker0":["172.17.0.1/16"],"eth0":["10.0.1.107/16","fe80::7e1e:52ff:fea3:dc89/64"],"lo":["127.0.0.1/8","::1/128"],"tailscale0":["fe80::b53c:8e1d:2367:ec61/64"]},"Interface":{"docker0":{"Index":3,"MTU":1500,"Name":"docker0","HardwareAddr":"AkLEW1pr","Flags":19,"AltAddrs":null,"Desc":""},"eth0":{"Index":2,"MTU":1500,"Name":"eth0","HardwareAddr":"fB5So9yJ","Flags":51,"AltAddrs":null,"Desc":""},"lo":{"Index":1,"MTU":65536,"Name":"lo","HardwareAddr":null,"Flags":37,"AltAddrs":null,"Desc":""},"tailscale0":{"Index":4,"MTU":1280,"Name":"tailscale0","HardwareAddr":null,"Flags":57,"AltAddrs":null,"Desc":""}},"HaveV6":false,"HaveV4":true,"IsExpensive":false,"DefaultRouteInterface":"eth0","HTTPProxy":"","PAC":""}
+2026/08/08 21:26:32 pm: using backend prefs for "profile-0554": Prefs{ra=false dns=true want=true routes=[] statefulFiltering=false nf=on update=check Persist{o=, n=[ZONc9] u="minecraft904curso@gmail.com"}}
+2026/08/08 21:26:32 LinkChange: major, rebinding. New state: interfaces.State{defaultRoute=eth0 ifs={docker0:[172.17.0.1/16] eth0:[10.0.1.107/16 llu6]} v4=true v6=false}
+2026/08/08 21:26:32 logpolicy: using system state directory "/var/lib/tailscale"
+2026/08/08 21:26:32 onPortUpdate(port=55245, network=udp6)
+2026/08/08 21:26:32 onPortUpdate(port=52077, network=udp4)
+2026/08/08 21:26:32 Rebind; defIf="eth0", ips=[10.0.1.107/16 fe80::7e1e:52ff:fea3:dc89/64]
+2026/08/08 21:26:32 magicsock: 0 active derp conns
+2026/08/08 21:26:32 monitor: gateway and self IP changed: gw=10.0.0.1 self=10.0.1.107
+2026/08/08 21:26:32 got LocalBackend in 43ms
+2026/08/08 21:26:32 Start
+2026/08/08 21:26:32 Backend: logs: be:d941d466a12ea8d32cf3032af11faf5877fe33d4c5961f3b3f7d588a1406ad7a fe:
+2026/08/08 21:26:32 control: client.Login(0)
+2026/08/08 21:26:32 health(warnable=warming-up): error: Tailscale is starting. Please wait.
+2026/08/08 21:26:32 control: doLogin(regen=false, hasUrl=false)
+2026/08/08 21:26:33 control: control server key from https://controlplane.tailscale.com: ts2021=[fSeS+], legacy=[nlFWp]
+2026/08/08 21:26:33 control: RegisterReq: onode= node=[ZONc9] fup=false nks=false
+2026/08/08 21:26:33 control: RegisterReq: got response; nodeKeyExpired=false, machineAuthorized=true; authURL=false
+2026/08/08 21:26:33 control: netmap: got new dial plan from control
+2026/08/08 21:26:33 health(warnable=not-in-map-poll): ok
+2026/08/08 21:26:33 active login: minecraft904curso@gmail.com
+2026/08/08 21:26:33 Switching ipn state NoState -> Starting (WantRunning=true, nm=true)
+2026/08/08 21:26:33 magicsock: SetPrivateKey called (init)
+2026/08/08 21:26:33 wgengine: Reconfig: configuring userspace WireGuard config (with 0/7 peers)
+2026/08/08 21:26:33 wgengine: Reconfig: configuring router
+2026/08/08 21:26:33 wgengine: Reconfig: configuring DNS
+2026/08/08 21:26:33 dns: Set: {DefaultResolvers:[] Routes:{tailb65475.ts.net.:[] ts.net.:[199.247.155.53 2620:111:8007::53]}+65arpa SearchDomains:[tailb65475.ts.net.] Hosts:8}
+2026/08/08 21:26:33 dns: Resolvercfg: {Routes:{.:[127.0.0.53 168.63.129.16] ts.net.:[199.247.155.53 2620:111:8007::53]} Hosts:8 LocalDomains:[tailb65475.ts.net.]+65arpa, cloud="azure"}
+2026/08/08 21:26:33 dns: OScfg: {Nameservers:[100.100.100.100] SearchDomains:[tailb65475.ts.net. as3oyaxyermercpknrxo0v1cld.cx.internal.cloudapp.net.] }
+2026/08/08 21:26:33 rename of "/etc/resolv.conf" to "/etc/resolv.pre-tailscale-backup.conf" failed (rename /etc/resolv.conf /etc/resolv.pre-tailscale-backup.conf: device or resource busy), falling back to copy+delete
+2026/08/08 21:26:33 restarted resolved after 1ms
+2026/08/08 21:26:33 peerapi: serving on http://100.81.146.48:50593
+2026/08/08 21:26:33 peerapi: serving on http://[fd7a:115c:a1e0::7432:9231]:32846
+2026/08/08 21:26:33 magicsock: home DERP changing from derp-0 [0ms] to derp-27 [6ms]
+2026/08/08 21:26:33 magicsock: home is now derp-27 (iad)
+2026/08/08 21:26:33 magicsock: adding connection to derp-27 for home-keep-alive
+2026/08/08 21:26:33 magicsock: 1 active derp conns: derp-27=cr0s,wr0s
+2026/08/08 21:26:33 control: NetInfo: NetInfo{varies=false hairpin= ipv6=false ipv6os=true udp=true icmpv4=false derp=#27 portmap= link="" firewallmode="ipt-default"}
+2026/08/08 21:26:33 Switching ipn state Starting -> Running (WantRunning=true, nm=true)
+2026/08/08 21:26:33 derphttp.Client.Connect: connecting to derp-27 (iad)
+2026/08/08 21:26:33 health(warnable=warming-up): ok
+2026/08/08 21:26:33 health(warnable=no-derp-connection): ok
+2026/08/08 21:26:33 magicsock: endpoints changed: 135.237.130.226:1040 (stun), 10.0.1.107:52077 (local), 172.17.0.1:52077 (local)
+2026/08/08 21:26:33 health(warnable=no-derp-connection): ok
+2026/08/08 21:26:33 magicsock: derp-27 connected; connGen=1
+2026/08/08 21:26:33 health(warnable=no-derp-connection): ok
+2026/08/08 21:26:33 [RATELIMIT] format("health(warnable=%s): ok")
+2026/08/08 21:27:12 wgengine: idle peer [sj8E3] now active, reconfiguring WireGuard
+2026/08/08 21:27:12 wgengine: Reconfig: configuring userspace WireGuard config (with 1/7 peers)
+2026/08/08 21:27:30 wgengine: idle peer [GgWBF] now active, reconfiguring WireGuard
+2026/08/08 21:27:30 wgengine: Reconfig: configuring userspace WireGuard config (with 2/7 peers)
+2026/08/08 21:27:37 wgengine: Reconfig: [GgWBF] changed from "discokey:a3ca545993d47f669021599e915af3253d3b75a4f057fa8eecde1d4256ce655d" to "discokey:ab0e3eaa1d64ebcd82ba2b34f4f074ea51063f6a800b3d52e177112cd215db2b"
+2026/08/08 21:27:37 wgengine: Reconfig: removing session keys for 1 peers
+2026/08/08 21:27:37 wgengine: Reconfig: configuring userspace WireGuard config (with 2/7 peers)
+2026/08/08 21:54:03 magicsock: adding connection to derp-26 for [GgWBF]
+2026/08/08 21:54:03 magicsock: 2 active derp conns: derp-26=cr0s,wr0s derp-27=cr27m0s,wr28ms
+2026/08/08 21:54:03 derphttp.Client.Send: connecting to derp-26 (nue)
+2026/08/08 21:54:04 magicsock: derp-26 connected; connGen=1
+2026/08/08 21:54:04 magicsock: derp-26 does not know about peer [GgWBF], removing route
+2026/08/08 21:54:09 magicsock: derp-26 does not know about peer [GgWBF], removing route
+2026/08/08 21:54:15 magicsock: derp-26 does not know about peer [GgWBF], removing route
+2026/08/08 21:54:21 magicsock: derp-26 does not know about peer [GgWBF], removing route
+2026/08/08 21:54:29 wgengine: idle peer [Nyh++] now active, reconfiguring WireGuard
+2026/08/08 21:54:29 wgengine: Reconfig: configuring userspace WireGuard config (with 3/7 peers)
+2026/08/08 21:54:30 magicsock: disco: node [Nyh++] d:d7686a30a26e6cee now using 8.243.64.241:41641 mtu=1360 tx=bfb9eb8b7903
+2026/08/08 21:55:33 magicsock: closing connection to derp-26 (idle), age 1m30s
+2026/08/08 21:55:33 magicsock: 1 active derp conns: derp-27=cr29m0s,wr31ms
+2026/08/08 21:58:07 wgengine: Reconfig: [GgWBF] changed from "discokey:ab0e3eaa1d64ebcd82ba2b34f4f074ea51063f6a800b3d52e177112cd215db2b" to "discokey:6083fd844ddecdef097cc2e01d4d527668085eb5a9d4691a9c80bd8e30df9945"
+2026/08/08 21:58:07 wgengine: Reconfig: removing session keys for 1 peers
+2026/08/08 21:58:07 wgengine: Reconfig: configuring userspace WireGuard config (with 3/7 peers)
+2026/08/08 21:58:10 magicsock: adding connection to derp-26 for [GgWBF]
+2026/08/08 21:58:10 magicsock: 2 active derp conns: derp-26=cr0s,wr0s derp-27=cr32m0s,wr20ms
+2026/08/08 21:58:10 derphttp.Client.Send: connecting to derp-26 (nue)
+2026/08/08 21:58:10 magicsock: derp-26 connected; connGen=1
+2026/08/08 21:59:55 magicsock: closing connection to derp-26 (idle), age 1m45s
+2026/08/08 21:59:55 magicsock: 1 active derp conns: derp-27=cr33m0s,wr3ms
+2026/08/08 22:00:51 magicsock: adding connection to derp-16 for [GgWBF]
+2026/08/08 22:00:51 magicsock: 2 active derp conns: derp-16=cr0s,wr0s derp-27=cr34m0s,wr0s
+2026/08/08 22:00:51 derphttp.Client.Recv: connecting to derp-16 (mia)
+2026/08/08 22:00:51 magicsock: derp-16 connected; connGen=1
