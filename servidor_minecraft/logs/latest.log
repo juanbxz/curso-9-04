@@ -1,0 +1,154 @@
+[21:26:40] [ServerMain/INFO]: [bootstrap] Running Java 21 (OpenJDK 64-Bit Server VM 21.0.11+10-1-24.04.2-Ubuntu; Ubuntu null) on Linux 6.8.0-1052-azure (amd64)
+[21:26:40] [ServerMain/INFO]: [bootstrap] Loading Paper 1.21.8-6-main@782ce95 (2025-07-18T20:26:58Z) for Minecraft 1.21.8
+[21:26:40] [ServerMain/INFO]: [PluginInitializerManager] Initializing plugins...
+[21:26:41] [ServerMain/INFO]: [PluginInitializerManager] Initialized 2 plugins
+[21:26:41] [ServerMain/INFO]: [PluginInitializerManager] Bukkit plugins (2):
+ - Essentials (2.22.0), LuckPerms (5.5.53)
+[21:26:46] [ServerMain/INFO]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, name=PROD]
+[21:26:48] [ServerMain/INFO]: Loaded 1407 recipes
+[21:26:48] [ServerMain/INFO]: Loaded 1520 advancements
+[21:26:48] [ServerMain/INFO]: [ca.spottedleaf.dataconverter.minecraft.datatypes.MCTypeRegistry] Initialising converters for DataConverter...
+[21:26:49] [ServerMain/INFO]: [ca.spottedleaf.dataconverter.minecraft.datatypes.MCTypeRegistry] Finished initialising converters for DataConverter in 442.7ms
+[21:26:49] [Server thread/INFO]: Starting minecraft server version 1.21.8
+[21:26:49] [Server thread/INFO]: Loading properties
+[21:26:49] [Server thread/INFO]: This server is running Paper version 1.21.8-6-main@782ce95 (2025-07-18T20:26:58Z) (Implementing API version 1.21.8-R0.1-SNAPSHOT)
+[21:26:49] [Server thread/INFO]: [spark] This server bundles the spark profiler. For more information please visit https://docs.papermc.io/paper/profiling
+[21:26:49] [Server thread/INFO]: Server Ping Player Sample Count: 12
+[21:26:49] [Server thread/INFO]: Using 4 threads for Netty based IO
+[21:26:50] [Server thread/INFO]: [MoonriseCommon] Paper is using 1 worker threads, 1 I/O threads
+[21:26:50] [Server thread/INFO]: [ChunkTaskScheduler] Chunk system is using population gen parallelism: true
+[21:26:50] [Server thread/INFO]: Default game type: SURVIVAL
+[21:26:50] [Server thread/INFO]: Generating keypair
+[21:26:50] [Server thread/INFO]: Starting Minecraft server on *:25565
+[21:26:50] [Server thread/INFO]: Using epoll channel type
+[21:26:50] [Server thread/INFO]: Paper: Using libdeflate (Linux x86_64) compression from Velocity.
+[21:26:50] [Server thread/INFO]: Paper: Using OpenSSL 3.x.x (Linux x86_64) cipher from Velocity.
+[21:26:51] [Server thread/INFO]: [LuckPerms] Loading server plugin LuckPerms v5.5.53
+[21:26:51] [Server thread/INFO]: [LuckPerms] Loading configuration...
+[21:26:51] [Server thread/INFO]: [Essentials] Loading server plugin Essentials v2.22.0
+[21:26:51] [Server thread/INFO]: Server permissions file permissions.yml is empty, ignoring it
+[21:26:51] [Server thread/INFO]: [LuckPerms] Enabling LuckPerms v5.5.53
+[21:26:51] [Server thread/INFO]:         __    
+[21:26:51] [Server thread/INFO]:   |    |__)   LuckPerms v5.5.53
+[21:26:51] [Server thread/INFO]:   |___ |      Running on Bukkit - Paper
+[21:26:51] [Server thread/INFO]: 
+[21:26:52] [Server thread/INFO]: [LuckPerms] Loading storage provider... [H2]
+[21:26:52] [Server thread/INFO]: [LuckPerms] Loading internal permission managers...
+[21:26:52] [Server thread/INFO]: [LuckPerms] Performing initial data load...
+[21:26:52] [Server thread/INFO]: [LuckPerms] Successfully enabled. (took 1192ms)
+[21:26:52] [Server thread/WARN]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
+[21:26:52] [Server thread/WARN]: The server will make no attempt to authenticate usernames. Beware.
+[21:26:52] [Server thread/WARN]: While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose.
+[21:26:52] [Server thread/WARN]: To change this, set "online-mode" to "true" in the server.properties file.
+[21:26:52] [Server thread/INFO]: Preparing level "world"
+[21:26:53] [Server thread/INFO]: Preparing start region for dimension minecraft:overworld
+[21:26:53] [Server thread/INFO]: Preparing spawn area: 0%
+[21:26:54] [Server thread/INFO]: Preparing spawn area: 2%
+[21:26:54] [Server thread/INFO]: Preparing spawn area: 20%
+[21:26:54] [Server thread/INFO]: Time elapsed: 1054 ms
+[21:26:54] [Server thread/INFO]: Preparing start region for dimension minecraft:the_nether
+[21:26:54] [Server thread/INFO]: Preparing spawn area: 0%
+[21:26:55] [Server thread/INFO]: Time elapsed: 325 ms
+[21:26:55] [Server thread/INFO]: Preparing start region for dimension minecraft:the_end
+[21:26:55] [Server thread/INFO]: Preparing spawn area: 0%
+[21:26:55] [Server thread/INFO]: Time elapsed: 175 ms
+[21:26:55] [Server thread/INFO]: [Essentials] Enabling Essentials v2.22.0
+[21:26:55] [Server thread/ERROR]: [Essentials] You are running an unsupported server version!
+[21:26:56] [Server thread/INFO]: [Essentials] Attempting to convert old kits in config.yml to new kits.yml
+[21:26:56] [Server thread/INFO]: [Essentials] No kits found to migrate.
+[21:26:56] [Server thread/INFO]: [Essentials] Selected 1.14.4+ Persistent Data Container Provider as the provider for PersistentDataProvider
+[21:26:56] [Server thread/INFO]: [Essentials] Selected 1.21.4+ Sync Commands Provider as the provider for SyncCommandsProvider
+[21:26:56] [Server thread/INFO]: [Essentials] Selected Reflection Online Mode Provider as the provider for OnlineModeProvider
+[21:26:56] [Server thread/INFO]: [Essentials] Selected Paper Known Commands Provider as the provider for KnownCommandsProvider
+[21:26:56] [Server thread/INFO]: [Essentials] Selected Paper Biome Key Provider as the provider for BiomeKeyProvider
+[21:26:56] [Server thread/INFO]: [Essentials] Selected 1.21+ InventoryView Interface ABI Provider as the provider for InventoryViewProvider
+[21:26:56] [Server thread/INFO]: [Essentials] Selected Paper Material Tag Provider as the provider for MaterialTagProvider
+[21:26:56] [Server thread/INFO]: [Essentials] Selected Paper Tick Count Provider as the provider for TickCountProvider
+[21:26:56] [Server thread/INFO]: [Essentials] Selected 1.14+ Sign Data Provider as the provider for SignDataProvider
+[21:26:56] [Server thread/INFO]: [Essentials] Selected 1.12+ Spawner Block Provider as the provider for SpawnerBlockProvider
+[21:26:56] [Server thread/INFO]: [Essentials] Selected 1.11+ Item Unbreakable Provider as the provider for ItemUnbreakableProvider
+[21:26:56] [Server thread/INFO]: [Essentials] Selected Paper Serialization Provider as the provider for SerializationProvider
+[21:26:56] [Server thread/INFO]: [Essentials] Selected Paper Container Provider as the provider for ContainerProvider
+[21:26:56] [Server thread/INFO]: [Essentials] Selected Paper Server State Provider as the provider for ServerStateProvider
+[21:26:56] [Server thread/INFO]: [Essentials] Selected 1.13+ Spawn Egg Provider as the provider for SpawnEggProvider
+[21:26:56] [Server thread/INFO]: [Essentials] Selected 1.12.2+ Player Locale Provider as the provider for PlayerLocaleProvider
+[21:26:56] [Server thread/INFO]: [Essentials] Selected 1.8.3+ Spawner Item Provider as the provider for SpawnerItemProvider
+[21:26:56] [Server thread/INFO]: [Essentials] Selected 1.17.1+ World Info Provider as the provider for WorldInfoProvider
+[21:26:56] [Server thread/INFO]: [Essentials] Selected 1.20.4+ Damage Event Provider as the provider for DamageEventProvider
+[21:26:56] [Server thread/INFO]: [Essentials] Selected 1.20.6+ Potion Meta Provider as the provider for PotionMetaProvider
+[21:26:56] [Server thread/INFO]: [Essentials] Selected Legacy Biome Name Provider as the provider for BiomeNameProvider
+[21:26:56] [Server thread/INFO]: [Essentials] Selected Reflection Formatted Command Alias Provider as the provider for FormattedCommandAliasProvider
+[21:26:56] [Server thread/INFO]: [Essentials] Selected Paper 1.13+ Tile Entity Provider as the provider for TileEntityProvider
+[21:26:56] [Server thread/INFO]: [Essentials] Selected 1.20.5+ Banner Data Provider as the provider for BannerDataProvider
+[21:26:56] [Server thread/INFO]: [Essentials] Loaded 46312 items from items.json.
+[21:26:56] [Server thread/INFO]: [Essentials] Using locale en
+[21:26:56] [Server thread/INFO]: [Essentials] ServerListPingEvent: Spigot iterator API
+[21:26:56] [Server thread/INFO]: [Essentials] Starting Metrics. Opt-out using the global bStats config.
+[21:26:56] [Server thread/WARN]: [Essentials] Detected supported permissions plugin LuckPerms without Vault installed.
+[21:26:56] [Server thread/WARN]: [Essentials] Features such as chat prefixes/suffixes and group-related functionality will not work until you install Vault.
+[21:26:56] [Server thread/INFO]: [Essentials] Using superperms-based permissions.
+[21:26:57] [Server thread/INFO]: [spark] Starting background profiler...
+[21:26:57] [Server thread/INFO]: Done preparing level "world" (4.755s)
+[21:26:57] [Server thread/INFO]: Running delayed init tasks
+[21:26:57] [Craft Scheduler Thread - 3 - Essentials/INFO]: [Essentials] Fetching version information...
+[21:26:57] [Server thread/INFO]: Done (18.397s)! For help, type "help"
+[21:27:14] [User Authenticator #0/INFO]: UUID of player Jordi_dior is 7d52711d-b6f8-3c54-8e67-1149631d1b33
+[21:27:15] [Server thread/INFO]: [HorriblePlayerLoginEventHack] You have plugins listening to the PlayerLoginEvent, this will cause re-configuration APIs to be unavailable: [LuckPerms]
+[21:27:16] [Server thread/INFO]: Jordi_dior joined the game
+[21:27:17] [Server thread/INFO]: Jordi_dior[/100.70.25.57:56218] logged in with entity id 26 at ([world]393.12230517383796, 67.5, 38.85417889368798)
+[21:27:50] [User Authenticator #0/INFO]: UUID of player Tmw_juan is ef70cbbe-001b-3964-9e89-729cf4147a2d
+[21:27:51] [Server thread/INFO]: Tmw_juan joined the game
+[21:27:51] [Server thread/INFO]: Tmw_juan[/100.109.18.74:60373] logged in with entity id 283 at ([world]338.73341208424546, 94.0, 26.1325276455997)
+[21:27:59] [Server thread/INFO]: Tmw_juan issued server command: /time set day
+[21:32:07] [Async Chat Thread - #1/INFO]: [Not Secure] <Tmw_juan> ya crecieron los arbolles diorjhan
+[21:32:12] [Async Chat Thread - #1/INFO]: [Not Secure] <Tmw_juan> ven a coger los brotes
+[21:33:00] [Async Chat Thread - #1/INFO]: [Not Secure] <Jordi_dior> reglame pa sembrar
+[21:33:07] [Async Chat Thread - #1/INFO]: [Not Secure] <Tmw_juan> bamboo?
+[21:33:11] [Server thread/INFO]: Jordi_dior issued server command: /y un arbol
+[21:33:20] [Async Chat Thread - #1/INFO]: [Not Secure] <Jordi_dior> y un arbol
+[21:33:28] [Async Chat Thread - #1/INFO]: [Not Secure] <Tmw_juan> cogelo
+[21:33:32] [Async Chat Thread - #1/INFO]: [Not Secure] <Jordi_dior> pico este?
+[21:33:39] [Async Chat Thread - #1/INFO]: [Not Secure] <Tmw_juan> cualquiera el q quieras
+[21:33:44] [Async Chat Thread - #1/INFO]: [Not Secure] <Jordi_dior> dame bambu
+[21:34:45] [Server thread/INFO]: Tmw_juan issued server command: /time set day
+[21:34:59] [Server thread/INFO]: Tmw_juan has made the advancement [Take Aim]
+[21:36:57] [Async Chat Thread - #2/INFO]: [Not Secure] <Tmw_juan> quieres explorar?
+[21:37:02] [Async Chat Thread - #2/INFO]: [Not Secure] <Jordi_dior> voy a terminar
+[21:37:12] [Async Chat Thread - #2/INFO]: [Not Secure] <Jordi_dior> ahorita voy
+[21:37:13] [Server thread/INFO]: Tmw_juan issued server command: /homes
+[21:37:21] [Server thread/INFO]: Tmw_juan issued server command: /homes bioma
+[21:37:34] [Async Chat Thread - #2/INFO]: [Not Secure] <Tmw_juan> encontre un arbol bacanito
+[21:37:46] [Async Chat Thread - #2/INFO]: [Not Secure] <Jordi_dior> me traes
+[21:39:01] [Async Chat Thread - #4/INFO]: [Not Secure] <Tmw_juan> es una madera blanca
+[21:39:44] [Server thread/INFO]: Tmw_juan has made the advancement [The Cutest Predator]
+[21:45:08] [Server thread/INFO]: Tmw_juan issued server command: /time set day
+[21:48:07] [Server thread/WARN]: Tmw_juan was kicked for floating too long!
+[21:48:07] [Server thread/INFO]: Tmw_juan lost connection: Flying is not enabled on this server
+[21:48:08] [Server thread/INFO]: Tmw_juan left the game
+[21:48:27] [User Authenticator #1/INFO]: UUID of player Tmw_juan is ef70cbbe-001b-3964-9e89-729cf4147a2d
+[21:48:29] [Server thread/INFO]: Tmw_juan joined the game
+[21:48:29] [Server thread/INFO]: Tmw_juan[/100.109.18.74:58620] logged in with entity id 8118 at ([world]-573.8694532950935, 65.65996784189953, 1659.9646885175423)
+[21:50:35] [Async Chat Thread - #6/INFO]: [Not Secure] <Tmw_juan> cual era el bioma q querias diorjhan?
+[21:50:52] [Async Chat Thread - #6/INFO]: [Not Secure] <Jordi_dior> mi casa esta cogiendo aura
+[21:50:55] [Async Chat Thread - #6/INFO]: [Not Secure] <Jordi_dior> ya me quedo aqui
+[21:51:02] [Async Chat Thread - #6/INFO]: [Not Secure] <Tmw_juan> a
+[21:51:14] [Async Chat Thread - #6/INFO]: [Not Secure] <Jordi_dior> quiero arboles de jungla
+[21:51:22] [Async Chat Thread - #6/INFO]: [Not Secure] <Tmw_juan> ay en la casa ay
+[21:51:31] [Async Chat Thread - #6/INFO]: [Not Secure] <Jordi_dior> R
+[21:52:16] [Server thread/INFO]: Tmw_juan lost connection: Disconnected
+[21:52:17] [Server thread/INFO]: Tmw_juan left the game
+[21:52:20] [User Authenticator #2/INFO]: UUID of player Tmw_juan is ef70cbbe-001b-3964-9e89-729cf4147a2d
+[21:52:22] [Server thread/INFO]: Tmw_juan joined the game
+[21:52:22] [Server thread/INFO]: Tmw_juan[/100.109.18.74:51468] logged in with entity id 10465 at ([world]-545.0787350213269, 65.0, 1925.299376728964)
+[21:52:40] [Async Chat Thread - #8/INFO]: [Not Secure] <Tmw_juan> me encontre otra aldea
+[21:52:48] [Async Chat Thread - #8/INFO]: [Not Secure] <Jordi_dior> pro
+[21:53:11] [Async Chat Thread - #8/INFO]: [Not Secure] <Tmw_juan> hare cositas aca
+[21:53:22] [Server thread/INFO]: Tmw_juan issued server command: /sethome aldea
+[21:53:34] [Async Chat Thread - #8/INFO]: [Not Secure] <Tmw_juan> voy a reiniciar el compu
+[21:53:36] [Async Chat Thread - #8/INFO]: [Not Secure] <Jordi_dior> increible
+[21:53:36] [Server thread/INFO]: Tmw_juan lost connection: Disconnected
+[21:53:36] [Server thread/INFO]: Tmw_juan left the game
+[21:54:32] [User Authenticator #3/INFO]: UUID of player adrianapadilla is 1071bb5f-1117-35c5-996b-605209738f8a
+[21:54:33] [Server thread/INFO]: adrianapadilla joined the game
+[21:54:33] [Server thread/INFO]: adrianapadilla[/100.118.148.111:57578] logged in with entity id 11221 at ([world]368.8175430739761, 69.0, -15.450023196284885)
+[21:57:37] [Server thread/INFO]: adrianapadilla has made the advancement [What a Deal!]
