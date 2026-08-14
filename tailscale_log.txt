@@ -108,3 +108,117 @@
 2026/08/08 22:00:51 magicsock: 2 active derp conns: derp-16=cr0s,wr0s derp-27=cr34m0s,wr0s
 2026/08/08 22:00:51 derphttp.Client.Recv: connecting to derp-16 (mia)
 2026/08/08 22:00:51 magicsock: derp-16 connected; connGen=1
+2026/08/08 22:21:11 wgengine: idle peer [ejAtE] now active, reconfiguring WireGuard
+2026/08/08 22:21:11 wgengine: Reconfig: configuring userspace WireGuard config (with 4/7 peers)
+2026/08/08 22:21:11 magicsock: disco: node [ejAtE] d:8926a69d915c5b1c now using 8.243.64.241:49152 mtu=1360 tx=b327b63e1f2a
+2026/08/08 22:21:22 magicsock: derp-16 does not know about peer [GgWBF], removing route
+2026/08/08 22:21:28 magicsock: derp-16 does not know about peer [GgWBF], removing route
+2026/08/08 22:21:34 magicsock: derp-16 does not know about peer [GgWBF], removing route
+2026/08/08 22:21:40 magicsock: derp-16 does not know about peer [GgWBF], removing route
+2026/08/08 22:21:46 magicsock: derp-16 does not know about peer [GgWBF], removing route
+2026/08/08 22:21:52 magicsock: derp-16 does not know about peer [GgWBF], removing route
+2026/08/08 22:21:57 magicsock: derp-16 does not know about peer [GgWBF], removing route
+2026/08/08 22:22:02 magicsock: derp-16 does not know about peer [GgWBF], removing route
+2026/08/08 22:22:07 magicsock: derp-16 does not know about peer [GgWBF], removing route
+2026/08/08 22:22:12 magicsock: derp-16 does not know about peer [GgWBF], removing route
+2026/08/08 22:22:18 magicsock: derp-16 does not know about peer [GgWBF], removing route
+2026/08/08 22:22:23 magicsock: derp-16 does not know about peer [GgWBF], removing route
+2026/08/08 22:22:28 magicsock: derp-16 does not know about peer [GgWBF], removing route
+2026/08/08 22:22:33 magicsock: derp-16 does not know about peer [GgWBF], removing route
+2026/08/08 22:22:39 magicsock: derp-16 does not know about peer [GgWBF], removing route
+2026/08/08 22:22:44 magicsock: derp-16 does not know about peer [GgWBF], removing route
+2026/08/08 22:22:49 magicsock: derp-16 does not know about peer [GgWBF], removing route
+2026/08/08 22:22:54 magicsock: derp-16 does not know about peer [GgWBF], removing route
+2026/08/08 22:22:59 magicsock: derp-16 does not know about peer [GgWBF], removing route
+2026/08/08 22:23:05 magicsock: derp-16 does not know about peer [GgWBF], removing route
+2026/08/08 22:23:10 magicsock: derp-16 does not know about peer [GgWBF], removing route
+2026/08/08 22:23:15 magicsock: derp-16 does not know about peer [GgWBF], removing route
+2026/08/08 22:23:16 peerapi: invalid request from [fd7a:115c:a1e0::7432:9231]:41352: invalid ip:port "fd7a:115c:a1e0::7432:9231:32846", IPv6 addresses must be surrounded by square brackets
+2026/08/08 22:23:16 peerapi: invalid request from [fd7a:115c:a1e0::7432:9231]:41448: invalid ip:port "fd7a:115c:a1e0::7432:9231:32846", IPv6 addresses must be surrounded by square brackets
+2026/08/08 22:23:20 magicsock: derp-16 does not know about peer [GgWBF], removing route
+2026/08/08 22:23:25 magicsock: derp-16 does not know about peer [GgWBF], removing route
+2026/08/08 22:23:30 magicsock: derp-16 does not know about peer [GgWBF], removing route
+2026/08/08 22:23:36 magicsock: derp-16 does not know about peer [GgWBF], removing route
+2026/08/08 22:23:41 magicsock: derp-16 does not know about peer [GgWBF], removing route
+2026/08/08 22:23:46 magicsock: derp-16 does not know about peer [GgWBF], removing route
+2026/08/08 22:23:51 magicsock: derp-16 does not know about peer [GgWBF], removing route
+2026/08/08 22:23:56 magicsock: derp-16 does not know about peer [GgWBF], removing route
+2026/08/08 22:24:01 magicsock: derp-16 does not know about peer [GgWBF], removing route
+2026/08/08 22:24:06 magicsock: derp-16 does not know about peer [GgWBF], removing route
+2026/08/08 22:24:12 magicsock: derp-16 does not know about peer [GgWBF], removing route
+2026/08/08 22:24:17 magicsock: derp-16 does not know about peer [GgWBF], removing route
+2026/08/08 22:24:22 magicsock: derp-16 does not know about peer [GgWBF], removing route
+2026/08/08 22:24:27 magicsock: derp-16 does not know about peer [GgWBF], removing route
+2026/08/08 22:24:32 magicsock: derp-16 does not know about peer [GgWBF], removing route
+2026/08/08 22:24:37 magicsock: derp-16 does not know about peer [GgWBF], removing route
+2026/08/08 22:24:43 magicsock: derp-16 does not know about peer [GgWBF], removing route
+2026/08/08 22:24:49 magicsock: derp-16 does not know about peer [GgWBF], removing route
+2026/08/08 22:24:55 magicsock: derp-16 does not know about peer [GgWBF], removing route
+2026/08/08 22:25:01 magicsock: derp-16 does not know about peer [GgWBF], removing route
+2026/08/08 22:25:07 magicsock: derp-16 does not know about peer [GgWBF], removing route
+2026/08/08 22:25:14 wgengine: Reconfig: [GgWBF] changed from "discokey:6083fd844ddecdef097cc2e01d4d527668085eb5a9d4691a9c80bd8e30df9945" to "discokey:750c125d565bbde12956827d84b91e60203bccdbee11e1684ffe468697d8d36f"
+2026/08/08 22:25:14 wgengine: Reconfig: removing session keys for 1 peers
+2026/08/08 22:25:14 wgengine: Reconfig: configuring userspace WireGuard config (with 4/7 peers)
+2026/08/08 22:28:25 magicsock: derp-16 does not know about peer [sj8E3], removing route
+2026/08/08 22:28:30 magicsock: derp-16 does not know about peer [sj8E3], removing route
+2026/08/08 22:28:35 magicsock: derp-16 does not know about peer [sj8E3], removing route
+2026/08/08 22:29:15 magicsock: derp-16 does not know about peer [sj8E3], removing route
+2026/08/08 22:29:21 magicsock: derp-16 does not know about peer [sj8E3], removing route
+2026/08/08 22:29:27 magicsock: derp-16 does not know about peer [sj8E3], removing route
+2026/08/08 22:29:33 magicsock: derp-16 does not know about peer [sj8E3], removing route
+2026/08/08 22:29:39 magicsock: derp-16 does not know about peer [sj8E3], removing route
+2026/08/08 22:29:45 magicsock: derp-16 does not know about peer [sj8E3], removing route
+2026/08/08 22:29:50 magicsock: derp-16 does not know about peer [sj8E3], removing route
+2026/08/08 22:29:57 magicsock: adding connection to derp-28 for [sj8E3]
+2026/08/08 22:29:57 magicsock: 3 active derp conns: derp-16=cr29m0s,wr39ms derp-27=cr1h3m0s,wr43s derp-28=cr0s,wr0s
+2026/08/08 22:29:57 derphttp.Client.Send: connecting to derp-28 (hel)
+2026/08/08 22:29:58 magicsock: derp-28 connected; connGen=1
+2026/08/08 22:34:06 magicsock: closing connection to derp-28 (idle), age 4m9s
+2026/08/08 22:34:06 magicsock: 2 active derp conns: derp-16=cr33m0s,wr28ms derp-27=cr1h8m0s,wr52s
+2026/08/08 22:50:27 magicsock: disco: node [ejAtE] d:8926a69d915c5b1c now using 8.243.64.241:38954 mtu=1360 tx=b1239faf42d7
+2026/08/08 23:45:42 magicsock: disco: node [ejAtE] d:8926a69d915c5b1c now using 8.243.64.241:46158 mtu=1360 tx=c0f5f176fa10
+2026/08/08 23:57:48 magicsock: derp-27 does not know about peer [ejAtE], removing route
+2026/08/08 23:57:54 magicsock: derp-27 does not know about peer [ejAtE], removing route
+2026/08/08 23:58:01 magicsock: derp-27 does not know about peer [ejAtE], removing route
+2026/08/08 23:58:07 magicsock: derp-27 does not know about peer [ejAtE], removing route
+2026/08/08 23:58:13 magicsock: derp-27 does not know about peer [ejAtE], removing route
+2026/08/08 23:58:18 magicsock: derp-27 does not know about peer [ejAtE], removing route
+2026/08/08 23:58:23 magicsock: derp-27 does not know about peer [ejAtE], removing route
+2026/08/08 23:58:28 magicsock: derp-27 does not know about peer [ejAtE], removing route
+2026/08/08 23:58:33 magicsock: derp-27 does not know about peer [ejAtE], removing route
+2026/08/08 23:58:39 magicsock: derp-27 does not know about peer [ejAtE], removing route
+2026/08/08 23:58:44 magicsock: derp-27 does not know about peer [ejAtE], removing route
+2026/08/08 23:58:49 magicsock: derp-27 does not know about peer [ejAtE], removing route
+2026/08/08 23:58:54 magicsock: derp-27 does not know about peer [ejAtE], removing route
+2026/08/08 23:58:59 magicsock: derp-27 does not know about peer [ejAtE], removing route
+2026/08/08 23:59:05 magicsock: derp-27 does not know about peer [ejAtE], removing route
+2026/08/08 23:59:10 magicsock: derp-27 does not know about peer [ejAtE], removing route
+2026/08/08 23:59:15 magicsock: derp-27 does not know about peer [ejAtE], removing route
+2026/08/08 23:59:20 magicsock: derp-27 does not know about peer [ejAtE], removing route
+2026/08/08 23:59:25 magicsock: derp-27 does not know about peer [ejAtE], removing route
+2026/08/08 23:59:30 magicsock: derp-27 does not know about peer [ejAtE], removing route
+2026/08/08 23:59:35 magicsock: derp-27 does not know about peer [ejAtE], removing route
+2026/08/08 23:59:40 magicsock: derp-27 does not know about peer [ejAtE], removing route
+2026/08/08 23:59:46 magicsock: derp-27 does not know about peer [ejAtE], removing route
+2026/08/08 23:59:51 magicsock: derp-27 does not know about peer [ejAtE], removing route
+2026/08/08 23:59:56 magicsock: derp-27 does not know about peer [ejAtE], removing route
+2026/08/09 00:00:01 magicsock: derp-27 does not know about peer [ejAtE], removing route
+2026/08/09 00:00:06 magicsock: derp-27 does not know about peer [ejAtE], removing route
+2026/08/09 00:00:11 magicsock: derp-27 does not know about peer [ejAtE], removing route
+2026/08/09 00:00:16 magicsock: derp-27 does not know about peer [ejAtE], removing route
+2026/08/09 00:00:22 magicsock: derp-27 does not know about peer [ejAtE], removing route
+2026/08/09 00:00:27 magicsock: derp-27 does not know about peer [ejAtE], removing route
+2026/08/09 00:00:32 magicsock: derp-27 does not know about peer [ejAtE], removing route
+2026/08/09 00:00:37 magicsock: derp-27 does not know about peer [ejAtE], removing route
+2026/08/09 00:00:42 magicsock: derp-27 does not know about peer [ejAtE], removing route
+2026/08/09 00:00:47 magicsock: derp-27 does not know about peer [ejAtE], removing route
+2026/08/09 00:00:52 magicsock: derp-27 does not know about peer [ejAtE], removing route
+2026/08/09 00:00:57 magicsock: derp-27 does not know about peer [ejAtE], removing route
+2026/08/09 00:01:03 magicsock: derp-27 does not know about peer [ejAtE], removing route
+2026/08/09 00:01:10 magicsock: derp-27 does not know about peer [ejAtE], removing route
+2026/08/09 00:01:16 magicsock: derp-27 does not know about peer [ejAtE], removing route
+2026/08/09 00:01:22 magicsock: derp-27 does not know about peer [ejAtE], removing route
+2026/08/09 00:01:28 magicsock: derp-27 does not know about peer [ejAtE], removing route
+2026/08/09 00:01:34 magicsock: derp-27 does not know about peer [ejAtE], removing route
+2026/08/09 00:01:40 magicsock: derp-27 does not know about peer [ejAtE], removing route
+2026/08/09 00:01:46 magicsock: derp-27 does not know about peer [ejAtE], removing route

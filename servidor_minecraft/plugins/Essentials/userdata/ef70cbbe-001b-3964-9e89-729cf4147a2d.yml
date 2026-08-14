@@ -12,31 +12,31 @@ powertoolsenabled: true
 accepting-pay: true
 baltop-exempt: false
 timestamps:
-  lastteleport: 1786226808435
+  lastteleport: 1786233540221
   lastheal: 0
   mute: 0
   jail: 0
   onlinejail: 0
-  logout: 1786226016728
-  login: 1786226332298
+  logout: 1786233917828
+  login: 1786227930196
 money: '0'
 last-account-name: Tmw_juan
 logoutlocation:
-  world: bbfacca8-fbe1-4b80-8a69-c67a52d222db
-  world-name: world
-  x: -412.06028133494993
-  y: 62.9375
-  z: 1937.5628506375485
-  yaw: 0.761322021484375
-  pitch: 7.349936008453369
+  world: f662888b-6faf-489f-ae66-effd12e7f9d1
+  world-name: world_nether
+  x: -60.48394629922637
+  y: 17.0
+  z: 227.77474935839382
+  yaw: -26.689239501953125
+  pitch: 31.650175094604492
 lastlocation:
   world: bbfacca8-fbe1-4b80-8a69-c67a52d222db
   world-name: world
-  x: 343.0320590641084
+  x: 343.3683656910209
   y: 93.0
-  z: 28.35680996456137
-  yaw: 151.35848999023438
-  pitch: 32.9999885559082
+  z: 28.355908604057316
+  yaw: 48.1602783203125
+  pitch: 35.550132751464844
 homes:
   home:
     world: bbfacca8-fbe1-4b80-8a69-c67a52d222db
@@ -94,3 +94,19 @@ homes:
     z: 1939.97202228845
     yaw: -84.88873291015625
     pitch: 25.49993896484375
+  nether:
+    world: bbfacca8-fbe1-4b80-8a69-c67a52d222db
+    world-name: world
+    x: -545.9725986674198
+    y: 65.5
+    z: 1922.4376174030328
+    yaw: 1.96099853515625
+    pitch: 20.09994125366211
+  netherita:
+    world: f662888b-6faf-489f-ae66-effd12e7f9d1
+    world-name: world_nether
+    x: -78.16529511205412
+    y: 17.0
+    z: 321.9444686896121
+    yaw: -58.33995056152344
+    pitch: 3.3001089096069336
